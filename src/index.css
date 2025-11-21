@@ -1,0 +1,24 @@
+.active {
+  position: relative;
+  padding-bottom: 5px;
+}
+.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 0;
+  background: black;
+  animation: borderMove 0.8s ease-in-out forwards;
+}
+
+@keyframes borderMove {
+  0% {
+    width: 0px;
+  }
+  100% {
+    width: 100%;
+    border-bottom: 2px solid black;
+  }
+}
